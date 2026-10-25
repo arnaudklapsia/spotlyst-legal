@@ -1,0 +1,55 @@
+/* Pages légales de Spotlyst : un seul fichier de style, sans police ni script externes. */
+:root {
+  --fond: #ffffff;
+  --texte: #1b1f24;
+  --texte-doux: #5a6370;
+  --accent: #1d6fe0;
+  --cadre: #d9dee5;
+  --alerte-fond: #fff4d6;
+  --alerte-bord: #e0a800;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #101418;
+    --texte: #eceff3;
+    --texte-doux: #a3adba;
+    --accent: #6aa6ff;
+    --cadre: #2c343e;
+    --alerte-fond: #3a3015;
+    --alerte-bord: #c9a227;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+main, header, footer { max-width: 44rem; margin: 0 auto; padding: 1rem 1.25rem; }
+header { padding-top: 1.5rem; border-bottom: 1px solid var(--cadre); }
+header a { color: var(--texte); font-weight: 700; text-decoration: none; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.25rem; margin: 2rem 0 0.4rem; }
+h3 { font-size: 1.05rem; margin: 1.2rem 0 0.2rem; }
+p, li { margin: 0.5rem 0; }
+ul { padding-left: 1.3rem; }
+a { color: var(--accent); }
+.doux { color: var(--texte-doux); font-size: 0.95rem; }
+.version { color: var(--texte-doux); }
+.draft {
+  background: var(--alerte-fond);
+  border: 2px solid var(--alerte-bord);
+  border-radius: 0.6rem;
+  padding: 0.8rem 1rem;
+  margin: 1rem 0;
+}
+.completer { background: var(--alerte-fond); border-radius: 0.25rem; padding: 0 0.25rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+th, td { border: 1px solid var(--cadre); padding: 0.4rem 0.5rem; text-align: left; vertical-align: top; }
+th { background: color-mix(in srgb, var(--cadre) 40%, transparent); }
+.liens { list-style: none; padding: 0; }
+.liens li { margin: 0.8rem 0; }
+.liens a { font-size: 1.1rem; font-weight: 600; }
+footer { border-top: 1px solid var(--cadre); color: var(--texte-doux); font-size: 0.9rem; }
